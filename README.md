@@ -12,7 +12,7 @@ Self-hosted. Your own prices. No commission.
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-7a9a7e)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-17202a)](docs/agent-integration.md)
 
-[**Website**](https://laaielichter.github.io/innli-stays/) · [Quick start](#quick-start) · [For agent builders](docs/agent-integration.md) · [Owner guide](docs/owner-guide.md) · [Changelog](CHANGELOG.md) · [Nederlands](README.nl.md)
+[**Website**](https://laaielichter.github.io/innli-stays/) · [Quick start](#quick-start) · [For agent builders](docs/agent-integration.md) · [Owner guide](docs/owner-guide.md) · [Changelog](CHANGELOG.md) · [Nederlands](README.nl.md) · [Deutsch](docs/README.de.md)
 
 <a href="https://laaielichter.github.io/innli-stays/"><img src="site/og.png" alt="A guest's AI agent asks for a quiet, dog-friendly B&B. The stay answers through INNLI with confirmed facts and is booked direct." width="820"></a>
 
