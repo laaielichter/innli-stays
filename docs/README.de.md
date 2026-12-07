@@ -1,6 +1,6 @@
 # INNLI — Schnellstart (Deutsch)
 
-INNLI macht Ihr Gasthaus, Ihre Pension oder Ihr kleines Hotel für KI-Agenten auffindbar, verständlich und buchbar. Selbst gehostet, mit Ihren eigenen Preisen und ohne Provision. Gäste scrollen nicht mehr — ihre Agenten tun das. INNLI liefert dafür die Unterkunfts-Pass (bestätigte Fakten), eine MCP-Anbindung für KI-Agenten, ein WordPress-Plugin und ein Dashboard für Sie als Gastgeber.
+INNLI macht Ihr Gasthaus, Ihre Pension oder Ihr kleines Hotel für KI-Agenten auffindbar, verständlich und buchbar. Selbst gehostet, mit Ihren eigenen Preisen und ohne Provision. Gäste scrollen nicht mehr — ihre Agenten tun das. INNLI liefert dafür den Unterkunftspass (bestätigte Fakten), eine MCP-Anbindung für KI-Agenten, ein WordPress-Plugin und ein Dashboard für Sie als Gastgeber.
 
 Das ist nur der Schnellstart. Die vollständige englische Dokumentation finden Sie in der [README](../README.md).
 
@@ -12,6 +12,8 @@ Voraussetzung: Node.js 22.18 oder neuer. TypeScript läuft direkt, ohne Build-Sc
 npm install --omit=dev
 INNLI_LANG=en npm start      # zeigt einen Installationscode; öffnen Sie http://localhost:3000/dashboard/
 ```
+
+Für eine deutschsprachige Installation ersetzen Sie im Startbefehl `INNLI_LANG=en` durch `INNLI_LANG=de`.
 
 Der Assistent im Browser fragt nach dem Installationscode, Ihrem Namen, der Sprache Ihrer Texte und Ihrem ersten Zimmer. Danach erhalten Sie Ihren Inhaber-Schlüssel. Als Nächstes: [docs/owner-guide.md](owner-guide.md) (englisch). Um INNLI rund um die Uhr für Agenten erreichbar zu machen, siehe [docs/hosting.md](hosting.md) (englisch).
 
