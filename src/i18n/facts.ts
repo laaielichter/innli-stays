@@ -12,6 +12,7 @@ const LABELS: Record<string, Tr> = {
   'garden.present': { en: 'Garden', de: 'Garten', fr: 'Jardin' },
   'garden.fullyEnclosed': { en: 'Fully enclosed garden', de: 'Vollständig eingezäunter Garten', fr: 'Jardin entièrement clos' },
   'garden.shared': { en: 'Garden shared with other guests/hosts', de: 'Garten mit anderen Gästen/Gastgebern geteilt', fr: "Jardin partagé avec d'autres hôtes" },
+  'facilities.sauna': { en: 'Sauna or hot tub', de: 'Sauna oder Whirlpool', fr: 'Sauna ou bain à remous' },
   'breakfast.included': { en: 'Breakfast included in the price', de: 'Frühstück im Preis inbegriffen', fr: 'Petit-déjeuner inclus' },
   'breakfast.available': { en: 'Breakfast available', de: 'Frühstück erhältlich', fr: 'Petit-déjeuner disponible' },
   'breakfast.pricePerPerson': { en: 'Breakfast price per person per day (if not included)', de: 'Frühstückspreis pro Person und Tag (falls nicht inbegriffen)', fr: 'Prix du petit-déjeuner par personne et par jour (si non inclus)' },
@@ -103,6 +104,7 @@ const LABELS: Record<string, Tr> = {
 const CATEGORIES: Record<string, Tr> = {
   Huisdieren: { en: 'Pets', de: 'Haustiere', fr: 'Animaux' },
   Buitenruimte: { en: 'Outdoor space', de: 'Außenbereich', fr: 'Extérieur' },
+  Voorzieningen: { en: 'Facilities', de: 'Ausstattung', fr: 'Équipements' },
   Ontbijt: { en: 'Breakfast', de: 'Frühstück', fr: 'Petit-déjeuner' },
   'Aankomst & vertrek': { en: 'Arrival & departure', de: 'An- & Abreise', fr: 'Arrivée & départ' },
   Voorwaarden: { en: 'Conditions', de: 'Bedingungen', fr: 'Conditions' },

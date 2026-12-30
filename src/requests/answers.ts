@@ -19,6 +19,7 @@ import type { Store } from '../store.ts';
 const TOPICS: { words: string[]; facts: string[] }[] = [
   { words: ['hond*', 'huisdier*', 'dog*', 'pet', 'pets', 'puppy', 'hund*', 'haustier*', 'chien*', 'animal', 'animaux'], facts: ['pets.dogsAllowed', 'pets.maxDogs', 'pets.feePerDogPerNight', 'pets.rules'] },
   { words: ['tuin*', 'garden*', 'garten', 'jardin*', 'omheind*', 'afgesloten', 'fenced', 'enclosed', 'eingezaunt*', 'umzaunt*', 'clos', 'cloture*'], facts: ['garden.present', 'garden.fullyEnclosed', 'garden.shared'] },
+  { words: ['sauna*', 'hottub*', 'hot tub*', 'whirlpool*', 'bubbelbad*', 'jacuzzi*', 'wellness', 'spa', 'bain a remous', 'bains a remous', 'bain chaud'], facts: ['facilities.sauna'] },
   { words: ['ontbijt*', 'breakfast*', 'fruhstuck*', 'petit-dejeuner', 'petit dejeuner', 'vegetari*', 'vegan*', 'gluten*', 'lactose*', 'dieet*', 'diet*', 'allerg*', 'regime'], facts: ['breakfast.included', 'breakfast.available', 'breakfast.pricePerPerson', 'breakfast.times', 'breakfast.contents', 'breakfast.dietsOnRequest'] },
   { words: ['inchecken', 'check-in', 'checkin', 'check in', 'aankomst*', 'aankomen', 'arriv*', 'anreise', 'ankunft', 'ankommen', 'laat aan*', 'late arrival', 'spat*', 'tard'], facts: ['checkin.from', 'checkin.until'] },
   { words: ['uitchecken', 'check-out', 'checkout', 'check out', 'vertrek*', 'departure', 'leave', 'abreise', 'abfahrt', 'depart'], facts: ['checkout.until'] },

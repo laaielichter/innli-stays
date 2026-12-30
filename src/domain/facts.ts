@@ -40,6 +40,9 @@ export const FACT_CATALOG: FactDefinition[] = [
   { key: 'garden.fullyEnclosed', scope: 'property', type: 'boolean', category: 'Buitenruimte', label: 'Tuin volledig afgesloten', agentDescription: 'Garden is fully enclosed (a dog cannot get out)', critical: true, hint: 'Een foto van een tuin is geen bewijs: bevestig alleen als de tuin rondom dicht is, inclusief poort.' },
   { key: 'garden.shared', scope: 'property', type: 'boolean', category: 'Buitenruimte', label: 'Tuin gedeeld met andere gasten/eigenaar', agentDescription: 'Garden is shared with other guests or the owners', critical: false },
 
+  // Facilities
+  { key: 'facilities.sauna', scope: 'property', type: 'boolean', category: 'Voorzieningen', label: 'Sauna of hottub', agentDescription: 'Sauna or hot tub available for guests', critical: false },
+
   // Breakfast
   { key: 'breakfast.included', scope: 'property', type: 'boolean', category: 'Ontbijt', label: 'Ontbijt inbegrepen in de prijs', agentDescription: 'Breakfast is included in the rate', critical: true },
   { key: 'breakfast.available', scope: 'property', type: 'boolean', category: 'Ontbijt', label: 'Ontbijt beschikbaar', agentDescription: 'Breakfast can be booked', critical: false },
@@ -151,7 +154,7 @@ export function getFactDefinition(key: string): FactDefinition | undefined {
 }
 
 /** Facts about a building that mean nothing for a vehicle you drive away in. */
-const STAY_ONLY = /^(garden\.|breakfast\.|fees\.touristTax|location\.|parking\.|access\.|bathroom\.|unit\.|rules\.(partiesAllowed|quietHours)|checkin\.|checkout\.|eco\.carFreeReachable)/;
+const STAY_ONLY = /^(garden\.|breakfast\.|fees\.touristTax|location\.|parking\.|access\.|bathroom\.|unit\.|rules\.(partiesAllowed|quietHours)|checkin\.|checkout\.|eco\.carFreeReachable|facilities\.)/;
 
 /** Does this fact belong in the passport of this kind of property? */
 export function factApplies(def: FactDefinition, propertyType: string | undefined): boolean {
