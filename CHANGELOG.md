@@ -2,6 +2,12 @@
 
 Nederlands: [CHANGELOG.nl.md](CHANGELOG.nl.md).
 
+## 2.4.1 - 2026-12-30
+
+- **Text that is easier to read.** Grey, green and star colours on the dashboard and the guest pages now meet the contrast of WCAG AA. Thanks to @ciweilanqiu! (#135)
+- **[A glossary for hosts](docs/glossary.md)** explains 20 terms in plain English, from iCal to stop-sell. Thanks to @miloszdabrowski9797! (#123, #136)
+- **A sauna or hot tub is a fact in the passport.** Thanks to @flaviomartil! (#130, #134)
+
 ## 2.4.0 - 2026-12-29
 
 **Everything in INNLI is free, for everyone.** There is no paid version, no licence key and no paid add-on.

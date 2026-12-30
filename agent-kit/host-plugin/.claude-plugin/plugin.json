@@ -1,6 +1,6 @@
 {
   "name": "innli-host",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "description": "Help the owner of a B&B, holiday home, small hotel or camper rental run it through INNLI: daily overview, requests, guest questions, calendar, prices and cleaning. Nothing changes without the owner's yes.",
   "author": { "name": "INNLI" },
   "keywords": ["hospitality", "property-management", "bnb", "hotel", "mcp"]

@@ -3,7 +3,7 @@
   "name": "io.github.laaielichter/innli",
   "title": "INNLI stays",
   "description": "Book B&Bs, holiday homes, small hotels and campers whose hosts confirm their own facts.",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "websiteUrl": "https://github.com/laaielichter/innli-stays",
   "repository": {
     "url": "https://github.com/laaielichter/innli-stays",
@@ -25,7 +25,7 @@
     {
       "registryType": "npm",
       "identifier": "innli-stays",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "transport": {
         "type": "stdio"
       },
