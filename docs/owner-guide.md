@@ -2,6 +2,8 @@
 
 This guide is for B&B owners. The technical installation is described in [hosting.md](hosting.md).
 
+New to the terms used here? See the [glossary for hosts](glossary.md) for plain-language explanations.
+
 ## 1. Starting for the first time
 
 1. Start INNLI (`npm start`, or `docker compose up -d`).
