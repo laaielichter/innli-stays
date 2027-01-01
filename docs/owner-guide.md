@@ -18,6 +18,8 @@ Lost it? `npm run innli -- new-key <id>` creates a new one (stop INNLI first).
 
 At the top of **Overview** there is a *Getting started* checklist. Work through it from top to bottom.
 
+![The dashboard overview for the sample stay Agriturismo Il Poggio, showing the getting-started checklist with steps for the passport, photos, rooms, prices and calendar.](images/dashboard-overview.png)
+
 | Tab | What you do there |
 |---|---|
 | **Requests** | Accept or decline requests from guests |
@@ -28,6 +30,8 @@ At the top of **Overview** there is a *Getting started* checklist. Work through 
 | **Agent view** | Exactly what an AI agent sees about your stay |
 
 **Why confirm?** Agents only state confirmed details as fact. When something is unknown, they say so honestly. The more you confirm, the better you match specific questions ("enclosed garden for my dog", "ground-floor room").
+
+![The passport screen for the sample stay, showing a draft from the website, a starter pack, and confirmed facts about dogs with Save buttons.](images/dashboard-passport.png)
 
 ## 3. Languages and currency
 
@@ -90,6 +94,8 @@ Per room, under *Rates*:
 ## 6. Handling requests
 
 Guests (through an AI agent or your stay page) send a **request**. This is not yet a booking.
+
+![The requests screen for the sample stay, showing a booked request from a demo guest with the room, dates, price and cancellation terms.](images/dashboard-requests.png)
 
 - **Accept:** the nights are closed automatically in your room calendar, and the booking counts in your statistics.
 - **Decline:** with an optional message (e.g. an alternative date).
