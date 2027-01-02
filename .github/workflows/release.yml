@@ -1,9 +1,9 @@
 # Runs by itself: when package.json on main has a version without a release, that version is released.
 # By hand it still works too: Actions → Release → Run workflow (on main), or push a tag such as v2.3.0.
 # The tag is made from the version in package.json.
-# Maakt een GitHub-release met de zips (programma + WordPress-plugin) en een
-# Docker-image voor x86 en ARM (Raspberry Pi) op ghcr.io/<eigenaar>/innli,
-# en publiceert het npm-pakket innli-stays.
+# Makes a GitHub release with the zips (program + WordPress plugin) and a
+# Docker image for x86 and ARM (Raspberry Pi) at ghcr.io/<owner>/innli,
+# and publishes the npm package innli-stays.
 name: Release
 on:
   push:
@@ -55,7 +55,7 @@ jobs:
       - run: npm run lint:php
       # Stops here if the tag does not match the version.
       - run: npm run pakket
-      - name: GitHub-release maken
+      - name: Create GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
